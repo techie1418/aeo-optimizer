@@ -5,8 +5,10 @@ services:
     name: aeo-optimizer
     runtime: node
     plan: free
-    # Root npm install also installs the server/client workspaces, then build the client.
-    buildCommand: npm install && npm run build --workspace client
+    # `--include=dev` forces devDependencies (Vite/Tailwind) to install even though
+    # NODE_ENV=production — without it the build fails with "vite: not found" (exit 127).
+    # PUPPETEER_SKIP_DOWNLOAD avoids the heavy Chromium download during install.
+    buildCommand: PUPPETEER_SKIP_DOWNLOAD=true npm install --include=dev && npm run build --workspace client
     startCommand: npm run start --workspace server
     healthCheckPath: /api/health
     autoDeploy: true
