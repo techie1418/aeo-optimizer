@@ -1,0 +1,27 @@
+{
+  "name": "aeo-optimizer-server",
+  "version": "1.0.0",
+  "description": "AEO Optimizer backend — Express API, crawler, analyzers, scoring, AI recommendations.",
+  "type": "module",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch-path=src src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.97.1",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "compromise": "^14.14.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "natural": "^8.0.1",
+    "openai": "^4.77.0",
+    "puppeteer": "^23.11.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

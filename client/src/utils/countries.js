@@ -1,0 +1,48 @@
+/**
+ * Curated country/market list for DataForSEO lookups.
+ * `code` = DataForSEO location_code (2000 + ISO 3166-1 numeric), `lang` = default language_code.
+ */
+export const COUNTRIES = [
+  { code: 2840, name: 'United States', flag: '🇺🇸', lang: 'en' },
+  { code: 2826, name: 'United Kingdom', flag: '🇬🇧', lang: 'en' },
+  { code: 2356, name: 'India', flag: '🇮🇳', lang: 'en' },
+  { code: 2124, name: 'Canada', flag: '🇨🇦', lang: 'en' },
+  { code: 2036, name: 'Australia', flag: '🇦🇺', lang: 'en' },
+  { code: 2372, name: 'Ireland', flag: '🇮🇪', lang: 'en' },
+  { code: 2554, name: 'New Zealand', flag: '🇳🇿', lang: 'en' },
+  { code: 2710, name: 'South Africa', flag: '🇿🇦', lang: 'en' },
+  { code: 2784, name: 'United Arab Emirates', flag: '🇦🇪', lang: 'en' },
+  { code: 2682, name: 'Saudi Arabia', flag: '🇸🇦', lang: 'ar' },
+  { code: 2702, name: 'Singapore', flag: '🇸🇬', lang: 'en' },
+  { code: 2458, name: 'Malaysia', flag: '🇲🇾', lang: 'en' },
+  { code: 2360, name: 'Indonesia', flag: '🇮🇩', lang: 'id' },
+  { code: 2608, name: 'Philippines', flag: '🇵🇭', lang: 'en' },
+  { code: 2704, name: 'Vietnam', flag: '🇻🇳', lang: 'vi' },
+  { code: 2586, name: 'Pakistan', flag: '🇵🇰', lang: 'en' },
+  { code: 2050, name: 'Bangladesh', flag: '🇧🇩', lang: 'bn' },
+  { code: 2392, name: 'Japan', flag: '🇯🇵', lang: 'ja' },
+  { code: 2276, name: 'Germany', flag: '🇩🇪', lang: 'de' },
+  { code: 2250, name: 'France', flag: '🇫🇷', lang: 'fr' },
+  { code: 2724, name: 'Spain', flag: '🇪🇸', lang: 'es' },
+  { code: 2380, name: 'Italy', flag: '🇮🇹', lang: 'it' },
+  { code: 2528, name: 'Netherlands', flag: '🇳🇱', lang: 'nl' },
+  { code: 2056, name: 'Belgium', flag: '🇧🇪', lang: 'nl' },
+  { code: 2756, name: 'Switzerland', flag: '🇨🇭', lang: 'de' },
+  { code: 2040, name: 'Austria', flag: '🇦🇹', lang: 'de' },
+  { code: 2620, name: 'Portugal', flag: '🇵🇹', lang: 'pt' },
+  { code: 2616, name: 'Poland', flag: '🇵🇱', lang: 'pl' },
+  { code: 2752, name: 'Sweden', flag: '🇸🇪', lang: 'sv' },
+  { code: 2578, name: 'Norway', flag: '🇳🇴', lang: 'no' },
+  { code: 2208, name: 'Denmark', flag: '🇩🇰', lang: 'da' },
+  { code: 2246, name: 'Finland', flag: '🇫🇮', lang: 'fi' },
+  { code: 2792, name: 'Turkey', flag: '🇹🇷', lang: 'tr' },
+  { code: 2818, name: 'Egypt', flag: '🇪🇬', lang: 'ar' },
+  { code: 2566, name: 'Nigeria', flag: '🇳🇬', lang: 'en' },
+  { code: 2076, name: 'Brazil', flag: '🇧🇷', lang: 'pt' },
+  { code: 2484, name: 'Mexico', flag: '🇲🇽', lang: 'es' },
+  { code: 2032, name: 'Argentina', flag: '🇦🇷', lang: 'es' },
+  { code: 2152, name: 'Chile', flag: '🇨🇱', lang: 'es' },
+  { code: 2170, name: 'Colombia', flag: '🇨🇴', lang: 'es' },
+];
+
+export const DEFAULT_COUNTRY = COUNTRIES[0]; // United States

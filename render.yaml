@@ -1,0 +1,47 @@
+# Render.com blueprint — one public URL serving both the API and the React app.
+# Deploy: push this repo to GitHub, then on Render → "New +" → "Blueprint" → pick the repo.
+services:
+  - type: web
+    name: aeo-optimizer
+    runtime: node
+    plan: free
+    # Root npm install also installs the server/client workspaces, then build the client.
+    buildCommand: npm install && npm run build --workspace client
+    startCommand: npm run start --workspace server
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Password gate — set this to protect your API credits. Required for public use.
+      - key: APP_PASSWORD
+        sync: false
+      # Auto-generated server secret used to sign login tokens.
+      - key: SESSION_SECRET
+        generateValue: true
+      # --- AI (optional; add credit on the Anthropic account to activate) ---
+      - key: AI_PROVIDER
+        value: anthropic
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ANTHROPIC_MODEL
+        value: claude-sonnet-4-6
+      # --- DataForSEO (optional live data) ---
+      - key: DATAFORSEO_LOGIN
+        sync: false
+      - key: DATAFORSEO_PASSWORD
+        sync: false
+      - key: DATAFORSEO_LOCATION_CODE
+        value: "2840"
+      - key: DATAFORSEO_LANGUAGE_CODE
+        value: en
+      # --- Crawler ---
+      - key: USE_PUPPETEER
+        value: "false"
+      - key: CRAWL_TIMEOUT_MS
+        value: "30000"
+    # Persist saved reports across deploys/restarts (optional but recommended).
+    disk:
+      name: aeo-data
+      mountPath: /opt/render/project/src/server/data
+      sizeGB: 1
