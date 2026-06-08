@@ -40,8 +40,10 @@ services:
         value: "false"
       - key: CRAWL_TIMEOUT_MS
         value: "30000"
-    # Persist saved reports across deploys/restarts (optional but recommended).
-    disk:
-      name: aeo-data
-      mountPath: /opt/render/project/src/server/data
-      sizeGB: 1
+    # NOTE: A persistent disk (to keep saved reports across restarts) requires a
+    # PAID Render plan. On the free plan reports are ephemeral (reset on redeploy).
+    # To enable persistence later, upgrade the plan and add:
+    #   disk:
+    #     name: aeo-data
+    #     mountPath: /opt/render/project/src/server/data
+    #     sizeGB: 1
